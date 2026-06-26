@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Robozinho</title>
+  <rect x="18" y="28" width="84" height="70" rx="16" ry="16" fill="#0f3b6f" opacity="0.95"/>
+  <rect x="32" y="14" width="56" height="24" rx="12" fill="#0f3b6f"/>
+  <circle cx="45" cy="50" r="10" fill="#fff"/>
+  <circle cx="75" cy="50" r="10" fill="#fff"/>
+  <rect x="44" y="68" width="32" height="12" rx="6" fill="#fff"/>
+  <path d="M32 42 L18 42 L18 54 L32 54" fill="#0f3b6f"/>
+  <path d="M88 42 L102 42 L102 54 L88 54" fill="#0f3b6f"/>
+  <circle cx="60" cy="86" r="8" fill="#e0e7ff"/>
+  <path d="M42 100 C42 104 46 108 60 108 C74 108 78 104 78 100" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>
